@@ -48,57 +48,6 @@ export default function Header() {
         "
       >
         {/* Top Buttons */}
-        <div className="flex justify-end gap-4">
-          <button
-            onClick={() => i18n.changeLanguage("en")}
-            className="
-              rounded-xl
-              bg-stone-900/80
-              px-4
-              py-2
-              text-white
-              backdrop-blur
-              transition
-              hover:bg-stone-700
-            "
-          >
-            EN
-          </button>
-
-          <button
-            onClick={() => i18n.changeLanguage("es")}
-            className="
-              rounded-xl
-              bg-stone-900/80
-              px-4
-              py-2
-              text-white
-              backdrop-blur
-              transition
-              hover:bg-stone-700
-            "
-          >
-            ES
-          </button>
-
-          <button
-            onClick={() => {
-              setDarkMode((prev) => !prev);
-            }}
-            className="
-              rounded-xl
-              bg-stone-900/80
-              px-4
-              py-2
-              text-white
-              backdrop-blur
-              transition
-              hover:bg-stone-700
-            "
-          >
-            {darkMode ? "☀️" : "🌙"}
-          </button>
-        </div>
 
         {/* Hero Text */}
         <div className="max-w-3xl text-white">
@@ -123,30 +72,6 @@ export default function Header() {
             {t("hero.subtitle")}
           </p>
         </div>
-         <div className="mt-8 flex gap-4">
-    <a
-      href="/FacundoLoto_cv.pdf"
-      download
-      className="
-        rounded-2xl
-
-        bg-white
-        px-6
-        py-3
-
-        text-lg
-        font-semibold
-
-        text-black
-
-        transition
-        hover:scale-105
-        hover:bg-stone-200
-      "
-    >
-      📄 Download CV
-    </a>
-  </div>
       </div>
     </header>
   );

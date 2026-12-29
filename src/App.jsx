@@ -1,3 +1,4 @@
+
 import Header from "./components/Header";
 import About from "./components/About";
 
@@ -13,13 +14,8 @@ export default function App() {
     <div
       className="
         min-h-screen
-
-        bg-stone-100
-        text-black
-
-        dark:bg-stone-950
-        dark:text-white
-
+        bg-[var(--background)]
+        text-[var(--text)]
         transition-colors
         duration-300
       "

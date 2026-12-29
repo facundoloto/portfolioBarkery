@@ -16,7 +16,7 @@ const pasta = [
 
     description: {
       en: "",
-      es: "Fideos caseros al huevo bi-color con curcuma y tinta de calamar.",
+      es: "Fideos caseros al huevo bi-color con curcuma y colorante natural negro.",
     },
 
     images:[
@@ -47,7 +47,7 @@ const pasta = [
 
     description: {
       en: "Homemade ravioli with colour fillings with atun,muzarella and ricota.",
-      es: "Ravioles caseros con masa Bi-Color con relleno de aut, muzarella y ricota.",
+      es: "Ravioles caseros con masa Bi-Color con relleno de atun, muzarella y ricota.",
     },
 
     images:[

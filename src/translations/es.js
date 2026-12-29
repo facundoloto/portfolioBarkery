@@ -1,7 +1,7 @@
 const es = {
   hero: {
-    title: "Facundo Loto",
-    subtitle: "Portfolio de Panadería y Pastelería",
+    title: "FL BAKERY",
+    subtitle: "Catalogo de productos y creaciones de panaderia/pasteleria artesanal"
   },
 
   about: {

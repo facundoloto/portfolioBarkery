@@ -1,2 +1,49 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap');
+
 @import "tailwindcss";
-@custom-variant dark (&:where(.dark, .dark *));
+
+
+
+/* PALETA ARTESANAL */
+:root {
+  --background: #E8DDC8;
+  --surface: #F0E7D7;
+  --surface-hover: #E2D3BA;
+
+  --primary: #795438;
+  --secondary: #C5A77D;
+  --accent: #A65F42;
+
+  --text: #49352A;
+  --text-muted: #77685A;
+  --border: #D5C5AA;
+}
+
+/* MODO OSCURO */
+.dark {
+  --background: #29251F;
+  --surface: #383128;
+  --surface-hover: #494034;
+
+  --primary: #C5A77D;
+  --secondary: #A88B68;
+  --accent: #C17B58;
+
+  --text: #E8DDC8;
+  --text-muted: #B9AA96;
+  --border: #514638;
+}
+
+/* ESTILOS GENERALES */
+body {
+  margin: 0;
+  background-color: var(--background);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Lora', serif;
+}
